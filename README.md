@@ -3,7 +3,7 @@
 	<li>Oi 👋! Meu nome é Leonardo Carvalho</li>
 	<li>Visite meu site <a href="https://leonardocarvalho.dev/">Leonardo Carvalho DEV 🔥</a></li>
 	<li>Visite meu Linkedin <a href="https://www.linkedin.com/in/leocarvalhodev/">Linkedin</a></li>
-	<li><strong>JavaScript/TypeScript, ReactJS, NextJS, NodeJS, GraphQl</strong></li>
+	<li><strong>TypeScript, React, Next.js, TanStack, Node.js, NestJS, PostgreSQL, AWS, Flutter, Claude Code</strong></li>
 	
 </ul>
 
