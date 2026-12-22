@@ -18,29 +18,32 @@
 - [Website Psicóloga Maria Zink](https://github.com/Leorrc/website-psi-maria)
 - [Website ATC-SC](https://github.com/Leorrc/website-atc-sc)
 
-<br/>
-
 ## 🛠 &nbsp;Tech Stack
 
 <table>
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" width="48" alt="javascript logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="48" width="48" alt="typescript logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="48" width="48" alt="nodejs logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="48" width="48" alt="react logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="48" width="48" alt="nextjs logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="48" width="48" alt="tailwindcss logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" height="48" width="48" alt="jest logo" /></td>
+	<tr>
+    <td><img src="https://svgl.app/library/claude-ai-icon.svg" height="48" width="48" alt="Claude Code" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" height="48" width="48" alt="Flutter" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" height="48" width="48" alt="GitHub Actions" /></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/turborepo-icon-dark.svg"><img src="https://svgl.app/library/turborepo-icon-light.svg" height="48" width="48" alt="Turborepo" /></picture></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/playwright/playwright-original.svg" height="48" width="48" alt="Playwright" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitest/vitest-original.svg" height="48" width="48" alt="Vitest" /></td>
   </tr>
   <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" height="48" width="48" alt="docker logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="48" width="48" alt="docker logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="48" width="48" alt="amazonwebservices logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="48" width="48" alt="mongodb logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" height="48" width="48" alt="postgresql logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="48" width="48" alt="git logo" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="48" width="48" alt="figma logo" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" height="48" width="48" alt="TypeScript" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" height="48" width="48" alt="React" /></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/tanstack_dark.svg"><img src="https://svgl.app/library/tanstack_light.svg" height="48" width="48" alt="TanStack" /></picture></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" height="48" width="48" alt="Next.js" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" height="48" width="48" alt="Tailwind CSS" /></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/shadcn-ui_dark.svg"><img src="https://svgl.app/library/shadcn-ui.svg" height="48" width="48" alt="shadcn/ui" /></picture></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nestjs/nestjs-original.svg" height="48" width="48" alt="NestJS" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" height="48" width="48" alt="Node.js" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" height="48" width="48" alt="PostgreSQL" /></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/prisma_dark.svg"><img src="https://svgl.app/library/prisma.svg" height="48" width="48" alt="Prisma" /></picture></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="48" width="48" alt="AWS" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" height="48" width="48" alt="Docker" /></td>
   </tr>
 </table>
-
 
